@@ -1,0 +1,33 @@
+{
+ "n": 3540,
+ "name": "Portrait Lighting Shoot Planner",
+ "function": "plans a portrait frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#f472b6",
+ "layout": "dial",
+ "port": 35400,
+ "defaults": [
+  150.0,
+  6.0,
+  12.0,
+  15.0
+ ],
+ "result": [
+  82.8,
+  25.0,
+  10.8,
+  108.7
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"44\" r=\"22\" fill=\"#f472b6\"/><path d=\"M22 106 #f472b630 80 90 80 98 106Z\" fill=\"#f472b6\" opacity=\".8\"/></svg>"
+}
